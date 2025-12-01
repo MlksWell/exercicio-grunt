@@ -1,0 +1,32 @@
+@cor-principal: #3498db;
+@cor-texto: #333333;
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: @cor-texto;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.header {
+    background-color: @cor-principal;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.button {
+    background-color: @cor-principal;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.button:hover {
+    background-color: darken(@cor-principal, 10%);
+}
